@@ -1,0 +1,170 @@
+Create a **modern responsive Admin Panel for a Matka-style result management system**.
+
+Tech Stack:
+
+* Frontend: React.js (with responsive design)
+* Backend: Node.js + Express
+* Database: PostgreSQL
+* ORM: Prisma or Sequelize
+* UI Framework: Tailwind CSS or Material UI
+* Authentication: JWT based login system
+
+The admin panel must be **fully responsive (mobile + desktop)** and structured like a **modern SaaS dashboard**.
+
+---
+
+ADMIN PANEL PAGES
+
+1. Login Page
+
+* Admin login with email and password
+* Secure JWT authentication
+* Clean modern UI
+
+2. Dashboard
+   Display summary cards:
+
+* Total users
+* Total bids today
+* Total profit / loss
+* Active markets
+* Today's deposits
+* Today's withdrawals
+
+3. Market Management
+   Admin can:
+
+* Add market
+* Edit market
+* Delete market
+* Set open time
+* Set close time
+* Enable / disable market
+
+Example markets:
+Kalyan Morning
+Milan Day
+Time Bazar
+Rajdhani Night
+
+4. Result Management
+   Admin can declare:
+
+* Open result
+* Close result
+* Jodi result
+* Panna result
+
+Results must automatically update.
+
+5. Game Rates
+   Admin can set rates for:
+
+* Single Digit
+* Jodi Digit
+* Single Panna
+* Double Panna
+* Triple Panna
+* Half Sangam
+* Full Sangam
+
+6. Users Management
+   Admin can:
+
+* View users
+* Block / unblock user
+* Edit wallet balance
+
+7. Bids Management
+   Show table with:
+
+* User name
+* Market
+* Game type
+* Amount
+* Date
+* Status
+
+8. Deposit Requests
+   Admin can:
+
+* Approve deposit
+* Reject deposit
+* View payment screenshot
+
+9. Withdraw Requests
+   Admin can:
+
+* Approve withdrawal
+* Reject withdrawal
+
+10. Bank / UPI Settings
+    Admin can set:
+
+* UPI ID
+* Bank account
+* QR code image
+
+11. Notice / Announcement
+    Admin can create notices for users.
+
+12. Settings
+    Admin can change:
+
+* App name
+* Logo
+* Support phone number
+
+---
+
+POSTGRESQL DATABASE STRUCTURE
+
+Create tables for:
+
+Admins
+Users
+Markets
+Results
+Bids
+WalletTransactions
+Deposits
+WithdrawRequests
+GameRates
+Notices
+Settings
+
+---
+
+API REQUIREMENTS
+
+Create REST APIs for:
+
+Admin authentication
+User management
+Market CRUD
+Result declaration
+Bid management
+Deposit approval
+Withdrawal approval
+Game rates update
+
+---
+
+DESIGN REQUIREMENTS
+
+* Responsive dashboard layout
+* Sidebar navigation
+* Modern clean UI
+* White theme
+* Tables, cards and charts
+* Mobile responsive
+* Professional SaaS style design
+
+---
+
+EXTRA FEATURES
+
+* Auto calculation of winning bids
+* Wallet balance update after result
+* Real-time dashboard stats
+* Secure API validation
